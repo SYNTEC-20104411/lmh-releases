@@ -1,0 +1,10 @@
+{
+  "project": "SyntecFileManager",
+  "version": "0.43.0",
+  "tag": "SyntecFileManager-v0.43.0",
+  "url": "https://github.com/SYNTEC-20104411/releases/releases/download/SyntecFileManager-v0.43.0/SyntecFileManager-0.43.0.zip",
+  "sha256": "0e7ace6f06748cf1a4a809e5235cb8caa7a7fabcf75579f405b8e5788d5af71f",
+  "size": 81591014,
+  "published_at": "2026-12-24T11:20:20Z",
+  "notes": "0.43.0: 支持 GitHub 在线更新"
+}
