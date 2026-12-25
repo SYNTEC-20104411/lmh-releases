@@ -1,10 +1,10 @@
 {
   "project": "SyntecFileManager",
-  "version": "0.44.3",
-  "tag": "SyntecFileManager-v0.44.3",
-  "url": "https://github.com/SYNTEC-20104411/lmh-releases/releases/download/SyntecFileManager-v0.44.3/SyntecFileManager-0.44.3.zip",
-  "sha256": "5144550f1816cc8e1329362e4601e12cb95a1ae503fae50220c948582094b0ee",
-  "size": 87571184,
-  "published_at": "2026-12-25T09:07:02Z",
-  "notes": "0.44.3: 修复界面设计左侧列表窗口与列宽无法随分隔条自由调整的问题，说明文字改为自适应换行"
+  "version": "0.44.4",
+  "tag": "SyntecFileManager-v0.44.4",
+  "url": "https://github.com/SYNTEC-20104411/lmh-releases/releases/download/SyntecFileManager-v0.44.4/SyntecFileManager-0.44.4.zip",
+  "sha256": "806b1265a14240f81934f4db8c1ada6d742d377d593789eb56b6b4f14d88bfcd",
+  "size": 87572612,
+  "published_at": "2026-12-25T09:23:28Z",
+  "notes": "0.44.4: 彻底修复自动更新时误删暂存目录的致命 Bug（主窗销毁后 winfo_exists 抛 TclError 触发异常清理）"
 }
