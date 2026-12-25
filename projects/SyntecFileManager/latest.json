@@ -1,10 +1,10 @@
 {
   "project": "SyntecFileManager",
-  "version": "0.44.0",
-  "tag": "SyntecFileManager-v0.44.0",
-  "url": "https://github.com/SYNTEC-20104411/lmh-releases/releases/download/SyntecFileManager-v0.44.0/SyntecFileManager-0.44.0.zip",
-  "sha256": "035e691bff1e8cdee8d1d8dafc7dfc689f66fce132df99e4074a997ec4dbb8b3",
-  "size": 87571290,
-  "published_at": "2026-12-25T07:56:03Z",
-  "notes": "0.44.0: 新增常见图片格式（JPG/JPEG/BMP/PNG/GIF）直接预览，自动纠正 EXIF 方向并缩放超大图片"
+  "version": "0.44.1",
+  "tag": "SyntecFileManager-v0.44.1",
+  "url": "https://github.com/SYNTEC-20104411/lmh-releases/releases/download/SyntecFileManager-v0.44.1/SyntecFileManager-0.44.1.zip",
+  "sha256": "88958ab168a0056831bec4069476c16d65420487f337e964bfe1d4dcc7cf7e18",
+  "size": 87570899,
+  "published_at": "2026-12-25T08:37:22Z",
+  "notes": "0.44.1: 更新暂存与脚本优先放在软件同目录（适配公司透明加密白名单），更新成功后自动清理；检查更新加 no-cache 头并自动刷新旧弹窗"
 }
