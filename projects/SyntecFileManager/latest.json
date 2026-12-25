@@ -1,10 +1,10 @@
 {
   "project": "SyntecFileManager",
-  "version": "0.43.4",
-  "tag": "SyntecFileManager-v0.43.4",
-  "url": "https://github.com/SYNTEC-20104411/lmh-releases/releases/download/SyntecFileManager-v0.43.4/SyntecFileManager-0.43.4.zip",
-  "sha256": "e97ec7b6cea15810d7e6c2306941072811ff005f040b134df5c63eaab49fd527",
-  "size": 81592082,
-  "published_at": "2026-12-25T07:32:14Z",
-  "notes": "0.43.4: 修复更新后只关闭不重启（清理 PyInstaller 环境变量、等待父进程释放文件锁、覆盖重试 20 次、失败弹窗提示）"
+  "version": "0.43.5",
+  "tag": "SyntecFileManager-v0.43.5",
+  "url": "https://github.com/SYNTEC-20104411/lmh-releases/releases/download/SyntecFileManager-v0.43.5/SyntecFileManager-0.43.5.zip",
+  "sha256": "73ed0e0ffd69412307c54691ebe1e22fdeddef66bcbad73fdf6b887e2bd7c805",
+  "size": 81593512,
+  "published_at": "2026-12-25T07:48:14Z",
+  "notes": "0.43.5: 修复更新暂存目录在 %TEMP% 下丢失问题（改用 %LOCALAPPDATA%\\SyntecFileManager\\update-staging、启动前校验源目录、缺失时自动从 ZIP 重解压、失败保留现场并弹窗）"
 }
