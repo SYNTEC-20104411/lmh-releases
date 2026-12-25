@@ -1,0 +1,10 @@
+{
+  "project": "EnipWelderSimulator",
+  "version": "0.3.0",
+  "tag": "EnipWelderSimulator-v0.3.0",
+  "url": "https://github.com/SYNTEC-20104411/lmh-releases/releases/download/EnipWelderSimulator-v0.3.0/EnipWelderSimulator-0.3.0.zip",
+  "sha256": "73450e6175e57bbcd70f27b796e2f39334e2172fb5a566b47aa5a048c853ccb5",
+  "size": 4409315,
+  "published_at": "2026-12-25T07:39:54Z",
+  "notes": "EnipWelderSimulator 0.3.0（GitHub Actions 云端 Windows 构建）"
+}

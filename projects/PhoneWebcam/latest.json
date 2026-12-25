@@ -1,0 +1,10 @@
+{
+  "project": "PhoneWebcam",
+  "version": "0.1.0",
+  "tag": "PhoneWebcam-v0.1.0",
+  "url": "https://github.com/SYNTEC-20104411/lmh-releases/releases/download/PhoneWebcam-v0.1.0/PhoneWebcam-0.1.0.zip",
+  "sha256": "2410698dbb7b059892206a7410dcc7c0619a3190ef48111c4ca6110c10888b79",
+  "size": 60737,
+  "published_at": "2026-12-25T07:43:22Z",
+  "notes": "PhoneWebcam 0.1.0（GitHub Actions 云端 Windows 构建）"
+}

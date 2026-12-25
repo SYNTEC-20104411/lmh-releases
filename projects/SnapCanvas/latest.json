@@ -1,0 +1,10 @@
+{
+  "project": "SnapCanvas",
+  "version": "1.11.0",
+  "tag": "SnapCanvas-v1.11.0",
+  "url": "https://github.com/SYNTEC-20104411/lmh-releases/releases/download/SnapCanvas-v1.11.0/SnapCanvas-1.11.0.zip",
+  "sha256": "68f0677865f8197cb150388db5a2b7c3a7275978d17620133fdfd90cc90cc42a",
+  "size": 39376004,
+  "published_at": "2026-12-25T07:46:21Z",
+  "notes": "SnapCanvas 1.11.0（GitHub Actions 云端 Windows 构建）"
+}

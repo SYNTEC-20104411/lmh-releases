@@ -1,0 +1,10 @@
+{
+  "project": "SyntecRRegisterTool",
+  "version": "1.0.0",
+  "tag": "SyntecRRegisterTool-v1.0.0",
+  "url": "https://github.com/SYNTEC-20104411/lmh-releases/releases/download/SyntecRRegisterTool-v1.0.0/SyntecRRegisterTool-1.0.0.zip",
+  "sha256": "0c2f7d70d3efb311254950ef00041986752469bbfa306f5bf1455181345f07e5",
+  "size": 19211,
+  "published_at": "2026-12-25T07:42:55Z",
+  "notes": "SyntecRRegisterTool 1.0.0（GitHub Actions 云端 Windows 构建）"
+}

@@ -1,0 +1,10 @@
+{
+  "project": "ScreenRecorder",
+  "version": "0.1.0",
+  "tag": "ScreenRecorder-v0.1.0",
+  "url": "https://github.com/SYNTEC-20104411/lmh-releases/releases/download/ScreenRecorder-v0.1.0/ScreenRecorder-0.1.0.zip",
+  "sha256": "820a8eacf6fdf6145e701a55b67fd0ce1f766becd1d79d60543512e9da9a60fb",
+  "size": 90004416,
+  "published_at": "2026-12-25T07:48:05Z",
+  "notes": "ScreenRecorder 0.1.0（GitHub Actions 云端 Windows 构建）"
+}

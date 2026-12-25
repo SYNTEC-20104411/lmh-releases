@@ -1,0 +1,10 @@
+{
+  "project": "SyntecEhmiEditor",
+  "version": "1.21.3",
+  "tag": "SyntecEhmiEditor-v1.21.3",
+  "url": "https://github.com/SYNTEC-20104411/lmh-releases/releases/download/SyntecEhmiEditor-v1.21.3/SyntecEhmiEditor-1.21.3.zip",
+  "sha256": "85f40439910574feb5e5580e59e493da682705447935b5b8cb67cb138522cddc",
+  "size": 61920263,
+  "published_at": "2026-12-25T07:41:44Z",
+  "notes": "SyntecEhmiEditor 1.21.3（GitHub Actions 云端 Windows 构建）"
+}

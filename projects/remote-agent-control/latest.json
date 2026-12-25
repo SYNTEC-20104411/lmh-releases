@@ -1,0 +1,10 @@
+{
+  "project": "remote-agent-control",
+  "version": "0.1.0",
+  "tag": "remote-agent-control-v0.1.0",
+  "url": "https://github.com/SYNTEC-20104411/lmh-releases/releases/download/remote-agent-control-v0.1.0/remote-agent-control-0.1.0.zip",
+  "sha256": "c559e60cb9773a36e7ca9540534c67987fa8a157147075262a1c65eca5772fdb",
+  "size": 19291658,
+  "published_at": "2026-12-25T07:45:41Z",
+  "notes": "remote-agent-control 0.1.0（GitHub Actions 云端 Windows 构建）"
+}

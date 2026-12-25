@@ -1,0 +1,10 @@
+{
+  "project": "AIDiagnosisRemoteCollector",
+  "version": "0.1.0",
+  "tag": "AIDiagnosisRemoteCollector-v0.1.0",
+  "url": "https://github.com/SYNTEC-20104411/lmh-releases/releases/download/AIDiagnosisRemoteCollector-v0.1.0/AIDiagnosisRemoteCollector-0.1.0.zip",
+  "sha256": "a06f653143caa32a8301b082e56d18696ed0918e82b7de2fc7bd6d2f13875afb",
+  "size": 3087865,
+  "published_at": "2026-12-25T07:43:06Z",
+  "notes": "AIDiagnosisRemoteCollector 0.1.0（GitHub Actions 云端 Windows 构建）"
+}

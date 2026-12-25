@@ -1,0 +1,10 @@
+{
+  "project": "OkLogCli",
+  "version": "0.1.0",
+  "tag": "OkLogCli-v0.1.0",
+  "url": "https://github.com/SYNTEC-20104411/lmh-releases/releases/download/OkLogCli-v0.1.0/OkLogCli-0.1.0.zip",
+  "sha256": "6a16e84d79ac2cc7cdd09d1935e009a5d798ac79e78f3a8346b588e100544e5b",
+  "size": 29740670,
+  "published_at": "2026-12-25T07:40:27Z",
+  "notes": "OkLogCli 0.1.0（GitHub Actions 云端 Windows 构建）"
+}

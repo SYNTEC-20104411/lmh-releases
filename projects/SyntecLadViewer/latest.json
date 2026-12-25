@@ -1,0 +1,10 @@
+{
+  "project": "SyntecLadViewer",
+  "version": "1.2.1",
+  "tag": "SyntecLadViewer-v1.2.1",
+  "url": "https://github.com/SYNTEC-20104411/lmh-releases/releases/download/SyntecLadViewer-v1.2.1/SyntecLadViewer-1.2.1.zip",
+  "sha256": "0476fd7fa59ff6a4433d871c61f0178abd4de8cafc710133d6e8bf08bdcfbdbd",
+  "size": 65794708,
+  "published_at": "2026-12-25T07:43:56Z",
+  "notes": "SyntecLadViewer 1.2.1（GitHub Actions 云端 Windows 构建）"
+}
