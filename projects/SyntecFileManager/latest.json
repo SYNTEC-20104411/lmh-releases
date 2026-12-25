@@ -1,10 +1,10 @@
 {
   "project": "SyntecFileManager",
-  "version": "0.43.2",
-  "tag": "SyntecFileManager-v0.43.2",
-  "url": "https://github.com/SYNTEC-20104411/releases/releases/download/SyntecFileManager-v0.43.2/SyntecFileManager-0.43.2.zip",
-  "sha256": "1e3c03731abdc035783fce24a5ff8b070a2113688e884207ff9236786b8f5088",
-  "size": 81591146,
-  "published_at": "2026-12-25T07:11:09Z",
-  "notes": "0.43.2: 支持 Wayland/Linux SBL 备份包（前导 / 路径）及直接打开 .sb 备份文件"
+  "version": "0.43.3",
+  "tag": "SyntecFileManager-v0.43.3",
+  "url": "https://github.com/SYNTEC-20104411/releases/releases/download/SyntecFileManager-v0.43.3/SyntecFileManager-0.43.3.zip",
+  "sha256": "021217addb3f739acdb0d02f017855554882694e91fa22b46163fb3a91604325",
+  "size": 81592106,
+  "published_at": "2026-12-25T07:19:50Z",
+  "notes": "0.43.3: 更新检查增加 jsDelivr/GitHub API 多源自动回退，解决 503 Backend.max_conn reached；含 Wayland/Linux SBL 前导 / 与 .sb 备份直接打开支持"
 }
