@@ -1,10 +1,10 @@
 {
   "project": "SyntecFileManager",
-  "version": "0.44.1",
-  "tag": "SyntecFileManager-v0.44.1",
-  "url": "https://github.com/SYNTEC-20104411/lmh-releases/releases/download/SyntecFileManager-v0.44.1/SyntecFileManager-0.44.1.zip",
-  "sha256": "88958ab168a0056831bec4069476c16d65420487f337e964bfe1d4dcc7cf7e18",
-  "size": 87570899,
-  "published_at": "2026-12-25T08:37:22Z",
-  "notes": "0.44.1: 更新暂存与脚本优先放在软件同目录（适配公司透明加密白名单），更新成功后自动清理；检查更新加 no-cache 头并自动刷新旧弹窗"
+  "version": "0.44.2",
+  "tag": "SyntecFileManager-v0.44.2",
+  "url": "https://github.com/SYNTEC-20104411/lmh-releases/releases/download/SyntecFileManager-v0.44.2/SyntecFileManager-0.44.2.zip",
+  "sha256": "4a114945fbe672620bf031dfa46cf0efbdee5a130de2b93e88e3a1b51e7c479c",
+  "size": 87571582,
+  "published_at": "2026-12-25T08:58:34Z",
+  "notes": "0.44.2: 扫描选项新增 STD（STD / StdMMIRes 路径段），默认不勾选，勾选后扫描"
 }
