@@ -1,10 +1,10 @@
 {
   "project": "SyntecFileManager",
-  "version": "0.44.4",
-  "tag": "SyntecFileManager-v0.44.4",
-  "url": "https://github.com/SYNTEC-20104411/lmh-releases/releases/download/SyntecFileManager-v0.44.4/SyntecFileManager-0.44.4.zip",
-  "sha256": "806b1265a14240f81934f4db8c1ada6d742d377d593789eb56b6b4f14d88bfcd",
-  "size": 87572612,
-  "published_at": "2026-12-25T09:23:28Z",
-  "notes": "0.44.4: 彻底修复自动更新时误删暂存目录的致命 Bug（主窗销毁后 winfo_exists 抛 TclError 触发异常清理）"
+  "version": "0.45.0",
+  "tag": "SyntecFileManager-v0.45.0",
+  "url": "https://github.com/SYNTEC-20104411/lmh-releases/releases/download/SyntecFileManager-v0.45.0/SyntecFileManager-0.45.0.zip",
+  "sha256": "ff14de97cc18b3b2f543b74f8a18997f1eb4055defc3172d47225227f2523c62",
+  "size": 87574667,
+  "published_at": "2026-12-25T09:37:22Z",
+  "notes": "0.45.0: 完整打包支持备份项目选择「打包为备份（backup_<CRC32>.sb）」或「打包为安装包（package_<CRC32>.zip）」"
 }
