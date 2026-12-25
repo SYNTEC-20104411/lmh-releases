@@ -1,10 +1,10 @@
 {
   "project": "SyntecFileManager",
-  "version": "0.43.3",
-  "tag": "SyntecFileManager-v0.43.3",
-  "url": "https://github.com/SYNTEC-20104411/releases/releases/download/SyntecFileManager-v0.43.3/SyntecFileManager-0.43.3.zip",
-  "sha256": "021217addb3f739acdb0d02f017855554882694e91fa22b46163fb3a91604325",
-  "size": 81592106,
-  "published_at": "2026-12-25T07:19:50Z",
-  "notes": "0.43.3: 更新检查增加 jsDelivr/GitHub API 多源自动回退，解决 503 Backend.max_conn reached；含 Wayland/Linux SBL 前导 / 与 .sb 备份直接打开支持"
+  "version": "0.43.4",
+  "tag": "SyntecFileManager-v0.43.4",
+  "url": "https://github.com/SYNTEC-20104411/releases/releases/download/SyntecFileManager-v0.43.4/SyntecFileManager-0.43.4.zip",
+  "sha256": "e97ec7b6cea15810d7e6c2306941072811ff005f040b134df5c63eaab49fd527",
+  "size": 81592082,
+  "published_at": "2026-12-25T07:32:14Z",
+  "notes": "0.43.4: 修复更新后只关闭不重启（清理 PyInstaller 环境变量、等待父进程释放文件锁、覆盖重试 20 次、失败弹窗提示）"
 }
