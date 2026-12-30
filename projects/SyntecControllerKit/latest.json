@@ -1,0 +1,10 @@
+{
+  "project": "SyntecControllerKit",
+  "version": "0.18.0",
+  "tag": "SyntecControllerKit-v0.18.0",
+  "url": "https://github.com/SYNTEC-20104411/lmh-releases/releases/download/SyntecControllerKit-v0.18.0/SyntecControllerKit-0.18.0.zip",
+  "sha256": "f8c90f9a3bc151bb992d33c05b97b09354f61f5464b828b8f128c945f712a0d3",
+  "size": 453054,
+  "published_at": "2026-12-30T04:45:01Z",
+  "notes": "SyntecControllerKit 0.18.0：运动学（106 DH/IK）、ocapi sample --joints、离线 Web UI 运动学模式与 CF 对齐；离线测试 978 项通过；Windows 待测"
+}
