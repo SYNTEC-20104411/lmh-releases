@@ -1,15 +1,13 @@
 {
-  "project": "SyntecTraceProbe",
-  "version": "1.25.0",
-  "tag": "SyntecTraceProbe-v1.25.0",
-  "url": "https://github.com/SYNTEC-20104411/lmh-releases/releases/download/SyntecTraceProbe-v1.25.0/syntec_TraceProbe-v1.25.0-full.zip",
-  "sha256": "c530269c84fff5510bba851e708a6e272f6046e99d55328a51b4e0ae93891015",
-  "size": 12624271,
-  "app_zip_url": "https://github.com/SYNTEC-20104411/lmh-releases/releases/download/SyntecTraceProbe-v1.25.0/syntec_TraceProbe-v1.25.0-app.zip",
-  "app_zip_size": 91009,
-  "app_zip_sha256": "9d5827a0540f9d1843afa37af2aed9ecf3bbf747ee86c1161c15f42701160319",
-  "sha256sums_url": "https://github.com/SYNTEC-20104411/lmh-releases/releases/download/SyntecTraceProbe-v1.25.0/SHA256SUMS.txt",
-  "sha256sums_size": 101,
-  "published_at": "2026-12-30T01:24:07Z",
-  "notes": "SyntecTraceProbe v1.25.0：波形交互三件套 + 视口统计、官方 ACSV 全兼容只读导入（16 路 Driver/Laser/运动学）、Layer01 共享纵轴、PNG/区间 CSV 导出。"
+    "project":  "SyntecTraceProbe",
+    "version":  "1.25.0",
+    "tag":  "SyntecTraceProbe-v1.25.0",
+    "url":  "https://github.com/SYNTEC-20104411/lmh-releases/releases/download/SyntecTraceProbe-v1.25.0/syntec_TraceProbe-v1.25.0-full.zip",
+    "sha256":  "3d94e124402787a0f037a5788f1e306d063a13cb19cfe0a9cb32081dd2f2bee8",
+    "size":  12624270,
+    "app_zip_url":  "https://github.com/SYNTEC-20104411/lmh-releases/releases/download/SyntecTraceProbe-v1.25.0/syntec_TraceProbe-v1.25.0-app.zip",
+    "app_zip_size":  91008,
+    "app_zip_sha256":  "859972474b42fac06723f1bc8c25b1d520870f6ee360a1b5ca5b2826a3cc0db4",
+    "sha256sums_url":  "https://github.com/SYNTEC-20104411/lmh-releases/releases/download/SyntecTraceProbe-v1.25.0/SHA256SUMS.txt",
+    "published_at":  "2026-12-30T01:39:10Z"
 }
