@@ -1,0 +1,11 @@
+{
+  "project": "SnapCanvas",
+  "client": "python",
+  "version": "1.11.0",
+  "tag": "SnapCanvas-v1.11.0",
+  "url": "https://github.com/SYNTEC-20104411/lmh-releases/releases/download/SnapCanvas-v1.11.0/SnapCanvas-1.11.0.zip",
+  "sha256": "3adf5fa6b5b7465da125acc6978865e91e03c7f1dba04a7f611ca8c3f15c086f",
+  "size": 83832739,
+  "published_at": "2026-12-30T09:58:52Z",
+  "notes": "SnapCanvas 1.11.0：录像音频与麦克风逻辑修复优化（1.10.0）+ PhoneWebCam 手机相机按需集成（1.11.0）"
+}
