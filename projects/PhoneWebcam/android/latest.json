@@ -1,0 +1,14 @@
+{
+  "project": "PhoneWebcam",
+  "client": "android",
+  "version": "0.2.0",
+  "versionCode": 3,
+  "apkUrl": "https://github.com/SYNTEC-20104411/lmh-releases/releases/download/phonewebcam-v0.2.0/PhoneWebCam-0.2.0.apk",
+  "url": "https://github.com/SYNTEC-20104411/lmh-releases/releases/download/phonewebcam-v0.2.0/PhoneWebCam-0.2.0.apk",
+  "sha256": "a2e6619b689bfe970aac05e39170e9204cdf873904b9030fed32e73151f7c8cb",
+  "size": 2250437,
+  "tag": "phonewebcam-v0.2.0",
+  "notes": "PhoneWebCam v0.2.0（Windows 伴侣 + /api/v1 网关 + 正式签名在线更新）",
+  "minVersion": "0.1.0",
+  "published_at": "2026-12-30T02:06:56Z"
+}
