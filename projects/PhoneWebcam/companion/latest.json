@@ -1,0 +1,12 @@
+{
+  "project": "PhoneWebcam",
+  "client": "windows-companion",
+  "version": "0.2.0",
+  "tag": "phonewebcam-v0.2.0",
+  "url": "https://github.com/SYNTEC-20104411/lmh-releases/releases/download/phonewebcam-v0.2.0/PhoneWebCamCompanion-0.2.0.exe",
+  "sha256": "adef9f290d55ec821377e45a7c4ac025c3fdc2d76f5f6fd47d656858112c9a41",
+  "size": 16733339,
+  "published_at": "2026-12-30T02:06:57Z",
+  "notes": "PhoneWebCam v0.2.0",
+  "minVersion": "0.1.0"
+}
