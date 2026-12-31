@@ -1,10 +1,10 @@
 {
   "project": "SyntecControllerKit",
-  "version": "0.18.0",
-  "tag": "SyntecControllerKit-v0.18.0",
-  "url": "https://github.com/SYNTEC-20104411/lmh-releases/releases/download/SyntecControllerKit-v0.18.0/SyntecControllerKit-0.18.0.zip",
-  "sha256": "f8c90f9a3bc151bb992d33c05b97b09354f61f5464b828b8f128c945f712a0d3",
-  "size": 453054,
-  "published_at": "2026-12-30T04:45:01Z",
-  "notes": "SyntecControllerKit 0.18.0：运动学（106 DH/IK）、ocapi sample --joints、离线 Web UI 运动学模式与 CF 对齐；离线测试 978 项通过；Windows 待测"
+  "version": "0.19.0",
+  "tag": "SyntecControllerKit-v0.19.0",
+  "url": "https://github.com/SYNTEC-20104411/lmh-releases/releases/download/SyntecControllerKit-v0.19.0/SyntecControllerKit-0.19.0.zip",
+  "sha256": "aa2a05c8565ed6c886b60186f5d78b9102991a5632c3ebfe0c130577adaff226",
+  "size": 3268532,
+  "published_at": "2026-12-31T01:57:44Z",
+  "notes": "SyntecControllerKit 0.19.0：功能自测台虚拟面板实时孪生（I231~I277/R5998 只读）、LA1468-10 3D 模型查看器、运动学 K1~K4、重启统一为 restart-system --confirm-stopped；离线测试 1172 项通过；未在线验证；实体按键短按、现场 I 点对应、Windows 待测"
 }
