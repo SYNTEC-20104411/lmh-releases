@@ -6,5 +6,5 @@
   "sha256": "aa2a05c8565ed6c886b60186f5d78b9102991a5632c3ebfe0c130577adaff226",
   "size": 3268532,
   "published_at": "2026-12-31T01:57:44Z",
-  "notes": "SyntecControllerKit 0.19.0：功能自测台虚拟面板实时孪生（I231~I277/R5998 只读）、LA1468-10 3D 模型查看器、运动学 K1~K4、重启统一为 restart-system --confirm-stopped；离线测试 1172 项通过；未在线验证；实体按键短按、现场 I 点对应、Windows 待测"
+  "notes": "SyntecControllerKit 0.19.0：功能自测台虚拟面板实时孪生（I231~I277/R5998 只读）、LA1468-10 3D 模型查看器、运动学 K1~K4、重启统一为 restart-system --confirm-stopped；离线测试 1172 项通过；测试环境在线只读冒烟/实测已完成（无写帧；未做控制器写/运动在线验证）；实体按键短按、现场 I 点对应、Windows 统一测试待测"
 }
