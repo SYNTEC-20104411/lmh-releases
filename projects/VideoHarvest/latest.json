@@ -1,11 +1,11 @@
 {
   "project": "VideoHarvest",
   "client": "python",
-  "version": "0.1.0",
-  "tag": "VideoHarvest-v0.1.0",
-  "url": "https://github.com/SYNTEC-20104411/lmh-releases/releases/download/VideoHarvest-v0.1.0/VideoHarvest-0.1.0.zip",
-  "sha256": "22705f9a465b1b0eb548f92477afcd78184c60b1e1317bdaa06beabb2ac4125f",
-  "size": 61385853,
-  "published_at": "2026-12-31T08:52:36Z",
-  "notes": "视频捕手 VideoHarvest 0.1.0：网页视频链接自动解析与下载（内置 yt-dlp + 兜底嗅探、中文文件名、断点续传、macOS arm64 打包、在线更新）"
+  "version": "0.1.1",
+  "tag": "VideoHarvest-v0.1.1",
+  "url": "https://github.com/SYNTEC-20104411/lmh-releases/releases/download/VideoHarvest-v0.1.1/VideoHarvest-0.1.1.zip",
+  "sha256": "9d70ff30315c01c666f4273c06ae9bdd847364a9c670dd4980d517841b8c81e3",
+  "size": 61419747,
+  "published_at": "2026-12-31T17:55:31Z",
+  "notes": "VideoHarvest 0.1.1（macOS arm64）：新增 B 站 DASH 音视频合并解析下载与抖音自研适配器；可选 cookies 默认关闭；仅公开可访问、无 DRM 视频"
 }
