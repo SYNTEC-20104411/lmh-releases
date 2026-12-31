@@ -1,11 +1,11 @@
 {
   "project": "VideoHarvest",
   "client": "python",
-  "version": "0.1.0",
-  "tag": "VideoHarvest-v0.1.0",
-  "url": "https://github.com/SYNTEC-20104411/lmh-releases/releases/download/VideoHarvest-v0.1.0/VideoHarvest-0.1.0-win-x64.zip",
-  "sha256": "ba0b0968b9ab7f97d9ea5a674cb83e5dc076ddb7652f63baa4eaa0cca4b36ab2",
-  "size": 205721778,
-  "published_at": "2026-12-31T09:55:00Z",
-  "notes": "Windows x64 免安装包：解压后可直接用 VideoHarvest.exe（GUI）或 VideoHarvestCli.exe / video-harvest.cmd（命令行，--parse/--download/--self-check）；CI 构建 + CLI 冒烟通过（rokae 真实下载 5,676,130B 校验）；GUI 与 PowerShell 更新替换未在 Windows 实机验证。仅用于公开可访问、无 DRM 视频。"
+  "version": "0.1.1",
+  "tag": "VideoHarvest-v0.1.1",
+  "url": "https://github.com/SYNTEC-20104411/lmh-releases/releases/download/VideoHarvest-v0.1.1/VideoHarvest-0.1.1-win-x64.zip",
+  "sha256": "6c37b4559c50ce6b462f1cf0b31d052764c57add504c92533a63d1c28ba6b137",
+  "size": 205778654,
+  "published_at": "2026-12-31T17:55:31Z",
+  "notes": "VideoHarvest 0.1.1（Windows x64）：新增 B 站与抖音解析下载；解压后 GUI VideoHarvest.exe 或 CLI VideoHarvestCli.exe / video-harvest.cmd；CI 冒烟通过，GUI 与更新替换未实机验证"
 }
