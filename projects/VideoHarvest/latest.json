@@ -4,8 +4,8 @@
   "version": "0.1.2",
   "tag": "VideoHarvest-v0.1.2",
   "url": "https://github.com/SYNTEC-20104411/lmh-releases/releases/download/VideoHarvest-v0.1.2/VideoHarvest-0.1.2.zip",
-  "sha256": "a4e8f1962fae2786fc7fdb3e08e4115725d305cb9ccafd5e78340cc947302ee1",
-  "size": 60844709,
+  "sha256": "5418814495da9bf5cc0091bf7ae427755fedca173455be8834d1eef1015a622f",
+  "size": 60839790,
   "published_at": "2027-01-01T03:04:50Z",
   "notes": "VideoHarvest 0.1.2（macOS arm64）：命令行入口 video-harvest 正式暴露，install-cli.sh 一行装进 PATH，含 B 站 DASH 合并与抖音适配器"
 }
