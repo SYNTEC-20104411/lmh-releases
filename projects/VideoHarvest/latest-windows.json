@@ -1,11 +1,11 @@
 {
   "project": "VideoHarvest",
   "client": "python",
-  "version": "0.1.1",
-  "tag": "VideoHarvest-v0.1.1",
-  "url": "https://github.com/SYNTEC-20104411/lmh-releases/releases/download/VideoHarvest-v0.1.1/VideoHarvest-0.1.1-win-x64.zip",
-  "sha256": "6c37b4559c50ce6b462f1cf0b31d052764c57add504c92533a63d1c28ba6b137",
-  "size": 205778654,
-  "published_at": "2026-12-31T17:55:31Z",
-  "notes": "VideoHarvest 0.1.1（Windows x64）：新增 B 站与抖音解析下载；解压后 GUI VideoHarvest.exe 或 CLI VideoHarvestCli.exe / video-harvest.cmd；CI 冒烟通过，GUI 与更新替换未实机验证"
+  "version": "0.1.2",
+  "tag": "VideoHarvest-v0.1.2",
+  "url": "https://github.com/SYNTEC-20104411/lmh-releases/releases/download/VideoHarvest-v0.1.2/VideoHarvest-0.1.2-win-x64.zip",
+  "sha256": "a464cab1b42e350eb4be0f5c27ca053eb3ce4c9f4c9aa355fc9b42ba61b65981",
+  "size": 205847508,
+  "published_at": "2027-01-01T03:04:50Z",
+  "notes": "VideoHarvest 0.1.2（Windows x64）：命令行入口完善（install-cli.ps1/uninstall-cli.ps1 + video-harvest.cmd），GUI 设置内命令行工具对话框"
 }
