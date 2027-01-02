@@ -1,11 +1,11 @@
 {
   "project": "VideoHarvest",
   "client": "python",
-  "version": "0.1.2",
-  "tag": "VideoHarvest-v0.1.2",
-  "url": "https://github.com/SYNTEC-20104411/lmh-releases/releases/download/VideoHarvest-v0.1.2/VideoHarvest-0.1.2-win-x64.zip",
-  "sha256": "a464cab1b42e350eb4be0f5c27ca053eb3ce4c9f4c9aa355fc9b42ba61b65981",
-  "size": 205847508,
-  "published_at": "2027-01-01T03:04:50Z",
-  "notes": "VideoHarvest 0.1.2（Windows x64）：命令行入口完善（install-cli.ps1/uninstall-cli.ps1 + video-harvest.cmd），GUI 设置内命令行工具对话框"
+  "version": "0.1.3",
+  "tag": "VideoHarvest-v0.1.3",
+  "url": "https://github.com/SYNTEC-20104411/lmh-releases/releases/download/VideoHarvest-v0.1.3/VideoHarvest-0.1.3-win-x64.zip",
+  "sha256": "7fd564a1278fb0a69fcc5e12f6c95d71951c2aeecd0da85cea4bb2c4359bbb1e",
+  "size": 206074666,
+  "published_at": "2027-01-02T15:46:54Z",
+  "notes": "VideoHarvest 0.1.3（Windows x64 精简包）：关键词搜索 + agent 浏览器工作流；无 QtWebEngine；GUI VideoHarvest.exe / CLI VideoHarvestCli.exe / video-harvest.cmd"
 }
